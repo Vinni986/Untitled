@@ -213,7 +213,7 @@ Expected outcomes include:
 
 ## Team
 
-Team Name: [Your Team Name]
+Team Name: Pseudoclan
 
 Hackathon:
 Zoho Catalyst Hackathon – Karnataka State Police Crime Intelligence Challenge
